@@ -1,0 +1,5 @@
+main.c:960:6:StartDefaultTask	8	static
+main.c:243:6:SystemClock_Config	128	static
+main.c:118:5:main	160	static
+main.c:1051:6:HAL_TIM_PeriodElapsedCallback	0	static
+main.c:1069:6:Error_Handler	0	static

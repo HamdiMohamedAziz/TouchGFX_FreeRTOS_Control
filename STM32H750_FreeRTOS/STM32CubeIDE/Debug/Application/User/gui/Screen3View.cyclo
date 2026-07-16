@@ -1,0 +1,14 @@
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:104:18:virtual void touchgfx::Screen::afterTransition()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:144:18:virtual void touchgfx::Screen::handleTickEvent()	1
+../../Middlewares/ST/touchgfx/framework/include/touchgfx/Screen.hpp:154:18:virtual void touchgfx::Screen::handleKeyEvent(uint8_t)	1
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:26:6:virtual void Screen3View::tearDownScreen()	1
+../../TouchGFX/gui/include/gui/screen3_screen/Screen3View.hpp:11:13:Screen3View::~Screen3View()	1
+../../TouchGFX/gui/include/gui/screen3_screen/Screen3View.hpp:11:13:virtual Screen3View::~Screen3View()	1
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:30:6:virtual void Screen3View::solution1function()	0
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:30:6:virtual void Screen3View::solution1function()	2
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:51:6:virtual void Screen3View::solution2function()	2
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:65:6:virtual void Screen3View::solution3function()	2
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:82:6:virtual void Screen3View::solution4function()	1
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:116:6:virtual void Screen3View::solution5function()	3
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:16:1:Screen3View::Screen3View()	1
+C:/TouchGFXProjects/maquetteJunior/TouchGFX/gui/src/screen3_screen/Screen3View.cpp:21:6:virtual void Screen3View::setupScreen()	1

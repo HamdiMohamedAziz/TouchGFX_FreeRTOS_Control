@@ -1,0 +1,69 @@
+Application.hpp:72:18:virtual void touchgfx::Application::changeToStartScreen()	0	static
+Application.hpp:91:18:virtual void touchgfx::Application::appSwitchScreen(uint8_t)	0	static
+Application.hpp:104:18:virtual void touchgfx::Application::requestRedraw(touchgfx::Rect&)	0	static
+Transition.hpp:72:18:virtual void touchgfx::Transition::tearDown()	0	static
+Transition.hpp:80:18:virtual void touchgfx::Transition::init()	0	static
+Transition.hpp:100:18:virtual void touchgfx::Transition::setScreenContainer(touchgfx::Container&)	0	static
+MVPApplication.hpp:43:7:touchgfx::MVPApplication::~MVPApplication()	0	static
+FrontendApplicationBase.hpp:16:13:FrontendApplicationBase::~FrontendApplicationBase()	0	static
+FrontendApplicationBase.hpp:18:18:virtual void FrontendApplicationBase::changeToStartScreen()	0	static
+NoTransition.hpp:35:18:virtual void touchgfx::NoTransition::handleTickEvent()	0	static
+SlideTransition.hpp:39:7:touchgfx::SlideTransition<(touchgfx::Direction)1>::~SlideTransition()	0	static
+SlideTransition.hpp:39:7:touchgfx::SlideTransition<(touchgfx::Direction)2>::~SlideTransition()	0	static
+SlideTransition.hpp:39:7:touchgfx::SlideTransition<(touchgfx::Direction)0>::~SlideTransition()	0	static
+SlideTransition.hpp:39:7:touchgfx::SlideTransition<(touchgfx::Direction)3>::~SlideTransition()	0	static
+NoTransition.hpp:31:7:touchgfx::NoTransition::~NoTransition()	0	static
+Callback.hpp:424:8:touchgfx::Callback<FrontendApplicationBase>::~Callback()	0	static
+Callback.hpp:449:18:void touchgfx::Callback<dest_type, void, void, void>::execute() [with dest_type = FrontendApplicationBase]	4	static
+Callback.hpp:459:18:bool touchgfx::Callback<dest_type, void, void, void>::isValid() const [with dest_type = FrontendApplicationBase]	0	static
+MVPApplication.hpp:43:7:virtual touchgfx::MVPApplication::~MVPApplication()	8	static
+NoTransition.hpp:31:7:virtual touchgfx::NoTransition::~NoTransition()	8	static
+FrontendApplicationBase.hpp:16:13:virtual FrontendApplicationBase::~FrontendApplicationBase()	8	static
+Callback.hpp:424:8:virtual touchgfx::Callback<FrontendApplicationBase>::~Callback()	8	static
+SlideTransition.hpp:39:7:virtual touchgfx::SlideTransition<(touchgfx::Direction)1>::~SlideTransition()	8	static
+SlideTransition.hpp:39:7:virtual touchgfx::SlideTransition<(touchgfx::Direction)2>::~SlideTransition()	8	static
+SlideTransition.hpp:39:7:virtual touchgfx::SlideTransition<(touchgfx::Direction)0>::~SlideTransition()	8	static
+SlideTransition.hpp:39:7:virtual touchgfx::SlideTransition<(touchgfx::Direction)3>::~SlideTransition()	8	static
+Transition.hpp:89:18:virtual void touchgfx::Transition::invalidate()	8	static
+SlideTransition.hpp:87:18:void touchgfx::SlideTransition<templateDirection>::handleTickEvent() [with touchgfx::Direction templateDirection = (touchgfx::Direction)2]	16	static
+SlideTransition.hpp:87:18:void touchgfx::SlideTransition<templateDirection>::handleTickEvent() [with touchgfx::Direction templateDirection = (touchgfx::Direction)3]	16	static
+SlideTransition.hpp:87:18:void touchgfx::SlideTransition<templateDirection>::handleTickEvent() [with touchgfx::Direction templateDirection = (touchgfx::Direction)1]	16	static
+SlideTransition.hpp:87:18:void touchgfx::SlideTransition<templateDirection>::handleTickEvent() [with touchgfx::Direction templateDirection = (touchgfx::Direction)0]	16	static
+SlideTransition.hpp:146:18:void touchgfx::SlideTransition<templateDirection>::tearDown() [with touchgfx::Direction templateDirection = (touchgfx::Direction)1]	0	static
+SlideTransition.hpp:146:18:void touchgfx::SlideTransition<templateDirection>::tearDown() [with touchgfx::Direction templateDirection = (touchgfx::Direction)2]	0	static
+SlideTransition.hpp:146:18:void touchgfx::SlideTransition<templateDirection>::tearDown() [with touchgfx::Direction templateDirection = (touchgfx::Direction)0]	0	static
+SlideTransition.hpp:146:18:void touchgfx::SlideTransition<templateDirection>::tearDown() [with touchgfx::Direction templateDirection = (touchgfx::Direction)3]	0	static
+SlideTransition.hpp:154:18:void touchgfx::SlideTransition<templateDirection>::init() [with touchgfx::Direction templateDirection = (touchgfx::Direction)2]	16	static
+SlideTransition.hpp:154:18:void touchgfx::SlideTransition<templateDirection>::init() [with touchgfx::Direction templateDirection = (touchgfx::Direction)3]	16	static
+SlideTransition.hpp:154:18:void touchgfx::SlideTransition<templateDirection>::init() [with touchgfx::Direction templateDirection = (touchgfx::Direction)1]	16	static
+SlideTransition.hpp:154:18:void touchgfx::SlideTransition<templateDirection>::init() [with touchgfx::Direction templateDirection = (touchgfx::Direction)0]	16	static
+MVPApplication.hpp:59:18:virtual void touchgfx::MVPApplication::handlePendingScreenTransition()	8	static
+Drawable.hpp:343:10:void touchgfx::Drawable::setXY(int16_t, int16_t)	16	static
+Drawable.hpp:413:10:void touchgfx::Drawable::setWidthHeight(int16_t, int16_t)	16	static
+HAL.hpp:308:17:static touchgfx::LCD& touchgfx::HAL::lcd()	0	static
+FrontendApplicationBase.cpp:23:1:FrontendApplicationBase::FrontendApplicationBase(Model&, FrontendHeap&)	24	static
+FrontendApplicationBase.cpp:42:6:void FrontendApplicationBase::gotoScreen1ScreenNoTransition()	0	static
+FrontendApplicationBase.cpp:53:6:void FrontendApplicationBase::gotoScreen1ScreenSlideTransitionNorth()	0	static
+FrontendApplicationBase.cpp:66:6:void FrontendApplicationBase::gotoScreen2ScreenSlideTransitionSouth()	0	static
+FrontendApplicationBase.cpp:77:6:void FrontendApplicationBase::gotoScreen2ScreenSlideTransitionWest()	0	static
+FrontendApplicationBase.cpp:88:6:void FrontendApplicationBase::gotoScreen2ScreenSlideTransitionEast()	0	static
+FrontendApplicationBase.cpp:101:6:void FrontendApplicationBase::gotoScreen3ScreenSlideTransitionEast()	0	static
+FrontendApplicationBase.cpp:114:6:void FrontendApplicationBase::gotoScreen4ScreenSlideTransitionWest()	0	static
+MVPApplication.hpp:161:16:PresenterType* touchgfx::makeTransition(touchgfx::Screen**, touchgfx::Presenter**, touchgfx::MVPHeap&, touchgfx::Transition**, ModelType*) [with ScreenType = Screen1View; PresenterType = Screen1Presenter; TransType = touchgfx::NoTransition; ModelType = Model]	32	static
+FrontendApplicationBase.cpp:48:6:void FrontendApplicationBase::gotoScreen1ScreenNoTransitionImpl()	16	static
+MVPApplication.hpp:161:16:PresenterType* touchgfx::makeTransition(touchgfx::Screen**, touchgfx::Presenter**, touchgfx::MVPHeap&, touchgfx::Transition**, ModelType*) [with ScreenType = Screen1View; PresenterType = Screen1Presenter; TransType = touchgfx::SlideTransition<(touchgfx::Direction)0>; ModelType = Model]	48	static
+FrontendApplicationBase.cpp:59:6:void FrontendApplicationBase::gotoScreen1ScreenSlideTransitionNorthImpl()	16	static
+AbstractPartition.hpp:135:8:T& touchgfx::AbstractPartition::at(uint16_t) [with T = Screen2View]	0	static
+AbstractPartition.hpp:135:8:T& touchgfx::AbstractPartition::at(uint16_t) [with T = Screen2Presenter]	0	static
+MVPApplication.hpp:161:16:PresenterType* touchgfx::makeTransition(touchgfx::Screen**, touchgfx::Presenter**, touchgfx::MVPHeap&, touchgfx::Transition**, ModelType*) [with ScreenType = Screen2View; PresenterType = Screen2Presenter; TransType = touchgfx::SlideTransition<(touchgfx::Direction)1>; ModelType = Model]	48	static
+FrontendApplicationBase.cpp:72:6:void FrontendApplicationBase::gotoScreen2ScreenSlideTransitionSouthImpl()	16	static
+SlideTransition.hpp:47:5:touchgfx::SlideTransition<templateDirection>::SlideTransition(uint8_t) [with touchgfx::Direction templateDirection = (touchgfx::Direction)3]	32	static
+MVPApplication.hpp:161:16:PresenterType* touchgfx::makeTransition(touchgfx::Screen**, touchgfx::Presenter**, touchgfx::MVPHeap&, touchgfx::Transition**, ModelType*) [with ScreenType = Screen2View; PresenterType = Screen2Presenter; TransType = touchgfx::SlideTransition<(touchgfx::Direction)3>; ModelType = Model]	32	static
+FrontendApplicationBase.cpp:83:6:void FrontendApplicationBase::gotoScreen2ScreenSlideTransitionWestImpl()	16	static
+MVPApplication.hpp:161:16:PresenterType* touchgfx::makeTransition(touchgfx::Screen**, touchgfx::Presenter**, touchgfx::MVPHeap&, touchgfx::Transition**, ModelType*) [with ScreenType = Screen4View; PresenterType = Screen4Presenter; TransType = touchgfx::SlideTransition<(touchgfx::Direction)3>; ModelType = Model]	32	static
+FrontendApplicationBase.cpp:120:6:void FrontendApplicationBase::gotoScreen4ScreenSlideTransitionWestImpl()	16	static
+SlideTransition.hpp:47:5:touchgfx::SlideTransition<templateDirection>::SlideTransition(uint8_t) [with touchgfx::Direction templateDirection = (touchgfx::Direction)2]	32	static
+MVPApplication.hpp:161:16:PresenterType* touchgfx::makeTransition(touchgfx::Screen**, touchgfx::Presenter**, touchgfx::MVPHeap&, touchgfx::Transition**, ModelType*) [with ScreenType = Screen2View; PresenterType = Screen2Presenter; TransType = touchgfx::SlideTransition<(touchgfx::Direction)2>; ModelType = Model]	32	static
+FrontendApplicationBase.cpp:94:6:void FrontendApplicationBase::gotoScreen2ScreenSlideTransitionEastImpl()	16	static
+MVPApplication.hpp:161:16:PresenterType* touchgfx::makeTransition(touchgfx::Screen**, touchgfx::Presenter**, touchgfx::MVPHeap&, touchgfx::Transition**, ModelType*) [with ScreenType = Screen3View; PresenterType = Screen3Presenter; TransType = touchgfx::SlideTransition<(touchgfx::Direction)2>; ModelType = Model]	32	static
+FrontendApplicationBase.cpp:107:6:void FrontendApplicationBase::gotoScreen3ScreenSlideTransitionEastImpl()	16	static
